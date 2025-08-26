@@ -1,0 +1,250 @@
+{
+  "products": [
+    {
+      "id": "wellmax-a60-9w",
+      "name": "LED Bulb A60 9W",
+      "brand": "Wellmax",
+      "category": "Lighting",
+      "subcategory": "Lamps",
+      "description": "High‑efficiency A60 LED bulb, 806 lm, 3000K/4000K/6500K options.",
+      "image": "https://images.unsplash.com/photo-1542751110-97427bbecf20?w=800&auto=format&fit=crop&q=60",
+      "tags": ["LED", "A60", "Bulb", "E27"]
+    },
+    {
+      "id": "wellmax-t8-18w",
+      "name": "LED Tube T8 1200mm 18W",
+      "brand": "Wellmax",
+      "category": "Lighting",
+      "subcategory": "Linear",
+      "description": "Durable T8 tube for commercial lighting, frosted cover.",
+      "image": "https://images.unsplash.com/photo-1555072956-7758afb20ea8?w=800&auto=format&fit=crop&q=60",
+      "tags": ["LED", "Tube", "T8", "1200mm"]
+    },
+    {
+      "id": "wellmax-panel-60x60",
+      "name": "LED Panel 60x60 40W",
+      "brand": "Wellmax",
+      "category": "Lighting",
+      "subcategory": "Panels",
+      "description": "Slim backlit LED panel for offices and retail.",
+      "image": "https://images.unsplash.com/photo-1581852017103-68acb13f9417?w=800&auto=format&fit=crop&q=60",
+      "tags": ["LED", "Panel", "600x600"]
+    },
+
+    {
+      "id": "megaman-gu10-5w",
+      "name": "Spotlight GU10 5W",
+      "brand": "Megaman",
+      "category": "Lighting",
+      "subcategory": "Spots",
+      "description": "GU10 LED spotlight, various CCTs, dimmable options.",
+      "image": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800&auto=format&fit=crop&q=60",
+      "tags": ["GU10", "Spot", "LED"]
+    },
+    {
+      "id": "megaman-downlight-12w",
+      "name": "Recessed Downlight 12W",
+      "brand": "Megaman",
+      "category": "Lighting",
+      "subcategory": "Downlights",
+      "description": "Energy‑saving recessed downlight with wide beam.",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Downlight", "Recessed", "LED"]
+    },
+    {
+      "id": "megaman-strip-kit",
+      "name": "LED Strip Kit 5m",
+      "brand": "Megaman",
+      "category": "Lighting",
+      "subcategory": "Strips",
+      "description": "Flexible LED strip with adhesive backing, 3000K.",
+      "image": "https://images.unsplash.com/photo-1604014237800-1c9102c81325?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Strip", "LED", "Accent"]
+    },
+
+    {
+      "id": "keylight-ceiling-24w",
+      "name": "Ceiling Fixture 24W",
+      "brand": "KeyLight",
+      "category": "Lighting",
+      "subcategory": "Fixtures",
+      "description": "Modern ceiling fixture with high CRI output.",
+      "image": "https://images.unsplash.com/photo-1552324190-9e586333c1b9?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Ceiling", "Fixture", "LED"]
+    },
+    {
+      "id": "keylight-flood-50w",
+      "name": "LED Floodlight 50W",
+      "brand": "KeyLight",
+      "category": "Outdoor",
+      "subcategory": "Floodlights",
+      "description": "Robust outdoor floodlight, IP65, 4000K.",
+      "image": "https://images.unsplash.com/photo-1563865436876-1a8b29547b30?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Flood", "Outdoor", "IP65"]
+    },
+    {
+      "id": "keylight-track-20w",
+      "name": "Track Light 20W",
+      "brand": "KeyLight",
+      "category": "Lighting",
+      "subcategory": "Track",
+      "description": "Adjustable track lighting for retail displays.",
+      "image": "https://images.unsplash.com/photo-1555085634-4223cf9f972e?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Track", "Retail", "LED"]
+    },
+
+    {
+      "id": "schneider-mcb-6kA",
+      "name": "MCB 6kA 1P C‑Curve",
+      "brand": "Schneider Electric",
+      "category": "Protection",
+      "subcategory": "MCB",
+      "description": "Miniature circuit breaker for residential circuits.",
+      "image": "https://images.unsplash.com/photo-1604072366595-e75dc92d0f5c?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Breaker", "MCB", "Protection"]
+    },
+    {
+      "id": "schneider-rcd-30ma",
+      "name": "RCD 30mA 2P",
+      "brand": "Schneider Electric",
+      "category": "Protection",
+      "subcategory": "RCD",
+      "description": "Residual current device for people protection.",
+      "image": "https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=800&auto=format&fit=crop&q=60",
+      "tags": ["RCD", "RCCB", "Safety"]
+    },
+    {
+      "id": "schneider-contactor-18a",
+      "name": "Contactor 18A",
+      "brand": "Schneider Electric",
+      "category": "Control",
+      "subcategory": "Contactors",
+      "description": "Reliable contactor for motor control applications.",
+      "image": "https://images.unsplash.com/photo-1558344714-2aa5b5cbe9e3?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Contactor", "Control"]
+    },
+
+    {
+      "id": "abb-mccb-125a",
+      "name": "MCCB 125A",
+      "brand": "ABB",
+      "category": "Protection",
+      "subcategory": "MCCB",
+      "description": "Molded case circuit breaker for distribution.",
+      "image": "https://images.unsplash.com/photo-1603072387084-3f2e3a41f31e?w=800&auto=format&fit=crop&q=60",
+      "tags": ["MCCB", "Breaker", "Distribution"]
+    },
+    {
+      "id": "abb-vfd-2.2kw",
+      "name": "Variable Frequency Drive 2.2kW",
+      "brand": "ABB",
+      "category": "Drives",
+      "subcategory": "VFD",
+      "description": "Efficient motor speed control for industrial use.",
+      "image": "https://images.unsplash.com/photo-1581090124898-9be9d429f86f?w=800&auto=format&fit=crop&q=60",
+      "tags": ["VFD", "Drives", "Automation"]
+    },
+    {
+      "id": "abb-contactor-25a",
+      "name": "Contactor 25A",
+      "brand": "ABB",
+      "category": "Control",
+      "subcategory": "Contactors",
+      "description": "Heavy‑duty contactor for automation panels.",
+      "image": "https://images.unsplash.com/photo-1581093588401-16ec283fe1b0?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Contactor", "Automation"]
+    },
+
+    {
+      "id": "eaton-ups-1500va",
+      "name": "UPS 1500VA Line‑Interactive",
+      "brand": "Eaton",
+      "category": "Power",
+      "subcategory": "UPS",
+      "description": "Power backup and surge protection for IT loads.",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=60",
+      "tags": ["UPS", "Backup", "Power"]
+    },
+    {
+      "id": "eaton-rcbo-30ma",
+      "name": "RCBO 1P+N 30mA",
+      "brand": "Eaton",
+      "category": "Protection",
+      "subcategory": "RCBO",
+      "description": "Combined overcurrent and residual current protection.",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&auto=format&fit=crop&q=60",
+      "tags": ["RCBO", "Protection"]
+    },
+    {
+      "id": "eaton-panelboard-12w",
+      "name": "Panelboard 12‑Way",
+      "brand": "Eaton",
+      "category": "Distribution",
+      "subcategory": "Panelboards",
+      "description": "Compact distribution panel with busbar system.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Panelboard", "Distribution"]
+    },
+
+    {
+      "id": "wellmax-flood-100w",
+      "name": "LED Floodlight 100W",
+      "brand": "Wellmax",
+      "category": "Outdoor",
+      "subcategory": "Floodlights",
+      "description": "High‑power outdoor floodlight, IP66.",
+      "image": "https://images.unsplash.com/photo-1563227815-0b4e84bd37f9?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Flood", "Outdoor", "IP66"]
+    },
+    {
+      "id": "megaman-panel-30x120",
+      "name": "LED Panel 30x120 36W",
+      "brand": "Megaman",
+      "category": "Lighting",
+      "subcategory": "Panels",
+      "description": "Narrow panel for corridors and offices.",
+      "image": "https://images.unsplash.com/photo-1582828487018-1cf5b12f1b5c?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Panel", "LED"]
+    },
+    {
+      "id": "keylight-wallpack-30w",
+      "name": "LED Wall Pack 30W",
+      "brand": "KeyLight",
+      "category": "Outdoor",
+      "subcategory": "Wall Packs",
+      "description": "Outdoor wall‑mounted fixture for perimeter lighting.",
+      "image": "https://images.unsplash.com/photo-1517705008128-361805f42e86?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Wall Pack", "Outdoor"]
+    },
+    {
+      "id": "schneider-socket-schuko",
+      "name": "Schuko Socket, White",
+      "brand": "Schneider Electric",
+      "category": "Wiring Devices",
+      "subcategory": "Sockets",
+      "description": "Aesthetic wiring device range, white finish.",
+      "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Socket", "Wiring"]
+    },
+    {
+      "id": "abb-rccb-30ma",
+      "name": "RCCB 30mA 4P",
+      "brand": "ABB",
+      "category": "Protection",
+      "subcategory": "RCD",
+      "description": "Residual current circuit breaker for people protection.",
+      "image": "https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=800&auto=format&fit=crop&q=60",
+      "tags": ["RCD", "RCCB", "Safety"]
+    },
+    {
+      "id": "eaton-contactor-32a",
+      "name": "Contactor 32A",
+      "brand": "Eaton",
+      "category": "Control",
+      "subcategory": "Contactors",
+      "description": "Contactor for HVAC and industrial loads.",
+      "image": "https://images.unsplash.com/photo-1581093588401-16ec283fe1b0?w=800&auto=format&fit=crop&q=60",
+      "tags": ["Contactor", "HVAC"]
+    }
+  ]
+}
